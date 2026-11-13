@@ -1,7 +1,7 @@
+// 成績判定 if文 範囲や複雑な条件に使う
 const score = 82;
 let rank = "";
 
-// 成績判定
 if (score >= 90) {
   rank = "S";
 } else if (score >= 80) {
@@ -15,7 +15,26 @@ if (score >= 90) {
 }
 
 document.getElementById("grade").innerHTML =
-  `<h2>成績判定</h2><p>${score}点：評価 ${rank}</p>`;
+  `<h2>成績判定 if文</h2><p>${score}点：評価 ${rank}</p>`;
+
+// 天気の switch文 値ごとに処理を分けるときに使う
+const weather = "晴れ";
+let activity = "";
+
+switch (weather) {
+  case "晴れ":
+    activity = "散歩する";
+    break;
+  case "雨":
+    activity = "家で過ごす";
+    break;
+  default:
+    activity = "天気を確認する";
+    break;
+}
+
+document.getElementById("weather").innerHTML =
+  `<h2>天気 switch文</h2><p>天気：${weather}</p><p>行動：${activity}</p>`;
 
 // ジャンケン
 const player = "グー";
