@@ -4,6 +4,7 @@ const products = [
   { name: "キーボード", price: 6800, category: "周辺機器" },
   { name: "モニター", price: 24800, category: "PC" }
 ];
+// console.log(products[0].name);
 
 const productArea = document.getElementById("products");
 for (let i = 0; i < products.length; i++) {
